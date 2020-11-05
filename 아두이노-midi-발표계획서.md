@@ -1,10 +1,10 @@
 아두이노 midi 발표계획서
-A반 7조 : 2019103994 염기진(전자공학과), 2020104208 방예은(전자공학과)
+A반 7![Image](https://share.icloud.com/photos/0Myz8WX64G-axOq1TQGEIrHNA)조 : 2019103994 염기진(전자공학과), 2020104208 방예은(전자공학과)
 
 1. 아이디어를 구상하게 된 계기 및 방향성
 - (음악에 관심) 
 (사진)
-![Ss](https://share.icloud.com/photos/00olRDc8UK_YQm16WtjLa7JdQ)
+
 -> (검색)
 (사진)
 -> (midi[Musical Instrument Digital Interface] 발견!)
